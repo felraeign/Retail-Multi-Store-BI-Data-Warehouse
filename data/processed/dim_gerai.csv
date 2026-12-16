@@ -1,0 +1,16 @@
+sk_gerai,kode_gerai,nama_gerai,kota,wilayah,tanggal_buka,berlaku_mulai,berlaku_sampai,versi,is_current
+1,G01,Gerai Jakarta Selatan,Jakarta Selatan,Jabodetabek,2022-01-01,2024-01-01,2099-12-31,1,1
+2,G02,Gerai Jakarta Timur,Jakarta Timur,Jabodetabek,2022-01-01,2024-01-01,2099-12-31,1,1
+3,G03,Gerai Depok,Depok,Jabodetabek,2022-01-01,2024-01-01,2099-12-31,1,1
+4,G04,Gerai Bekasi,Bekasi,Jabodetabek,2022-01-01,2024-01-01,2099-12-31,1,1
+5,G05,Gerai Bandung,Bandung,Jawa Barat,2022-01-01,2024-01-01,2025-06-30,1,0
+6,G05,Gerai Bandung,Bandung,Wilayah Tengah,2022-01-01,2025-07-01,2099-12-31,2,1
+7,G06,Gerai Cirebon,Cirebon,Jawa Barat,2022-01-01,2024-01-01,2025-06-30,1,0
+8,G06,Gerai Cirebon,Cirebon,Wilayah Tengah,2022-01-01,2025-07-01,2099-12-31,2,1
+9,G07,Gerai Semarang,Semarang,Jawa Tengah,2022-01-01,2024-01-01,2099-12-31,1,1
+10,G08,Gerai Solo,Solo,Jawa Tengah,2022-01-01,2024-01-01,2099-12-31,1,1
+11,G09,Gerai Surabaya,Surabaya,Jawa Timur,2022-01-01,2024-01-01,2099-12-31,1,1
+12,G10,Gerai Malang,Malang,Jawa Timur,2022-01-01,2024-01-01,2099-12-31,1,1
+13,G11,Gerai Denpasar,Denpasar,Bali Nusra,2022-01-01,2024-01-01,2025-06-30,1,0
+14,G11,Gerai Denpasar,Denpasar,Wilayah Tengah,2022-01-01,2025-07-01,2099-12-31,2,1
+15,G12,Gerai Mataram,Mataram,Bali Nusra,2022-01-01,2024-01-01,2099-12-31,1,1

@@ -1,0 +1,13 @@
+Tabel_Sumber,Aspek Kualitas,Jumlah Baris
+transaksi_pos_2024_2025.csv,Format tanggal non-ISO (DD/MM/YYYY atau DD-MM-YYYY),191
+transaksi_pos_2024_2025.csv,"Harga satuan menggunakan koma desimal (misal 7500,00)",51
+transaksi_pos_2024_2025.csv,Kode produk mengandung spasi berlebih / huruf kecil,151
+transaksi_pos_2024_2025.csv,Kolom kode_kasir kosong (NULL),261
+transaksi_pos_2024_2025.csv,"Duplikat pada tingkat grain (id_transaksi, kode_produk)",30
+transaksi_pos_2024_2025.csv,Kode produk orphan tidak ada di master (kode XXX...),56
+transaksi_pos_2024_2025.csv,Kuantitas (jumlah) bernilai negatif atau <= 0,41
+penerimaan_gerai_2024_2025.csv,Format tanggal_terima non-ISO (DD/MM/YYYY),12
+penerimaan_gerai_2024_2025.csv,Kode produk mengandung spasi berlebih,2
+penerimaan_gerai_2024_2025.csv,"Duplikat pada grain (id_penerimaan, nomor_baris)",10
+penerimaan_gerai_2024_2025.csv,Nilai qty_terima kosong (NULL),14
+penerimaan_gerai_2024_2025.csv,Kode produk orphan tidak ada di master (kode XXX...),6
