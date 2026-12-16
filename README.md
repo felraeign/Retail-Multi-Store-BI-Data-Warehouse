@@ -23,7 +23,10 @@ retail-paket-a-bi/
 │   ├── data_quality_audit.csv                    # Rekapitulasi temuan anomali data mentah
 │   └── paket_a_README_mahasiswa.md               # Spesifikasi & kamus data studi kasus
 ├── powerbi/
-│   └── Dashboard_Retail_Multi_Store.pbix         # Laporan Power BI 2 halaman (Dark Executive Theme)
+│   ├── Dashboard_Retail_Multi_Store.pbix         # Laporan Power BI 2 halaman (Dark Executive Theme)
+│   ├── preview1.png                              # Pratinjau Halaman 1 (Executive Overview)
+│   └── preview2.png                              # Pratinjau Halaman 2 (Product & Store SCD2)
+├── sql/
 ├── sql/
 │   └── paket_a_kerangka_skema_ritel.sql          # Skema DDL Star Schema (ANSI SQL) & Query Audit Integritas
 ├── .gitignore                                    # Daftar file/folder sementara yang diabaikan Git
